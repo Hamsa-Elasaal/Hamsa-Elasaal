@@ -23,7 +23,7 @@ I'm currently in the ITIDA Train to Hire Data Analytics bootcamp (delivered by S
 | [China modernization boundaries](https://github.com/Hamsa-Elasaal/china-modernization-boundaries) | Categorical analysis of technology adoption and social boundaries, WVS Wave 7 (R) |
 | [SEER breast cancer survival](https://github.com/Hamsa-Elasaal/seer-breast-cancer-survival) | Kaplan-Meier and log-rank survival analysis (R) |
 
-More repos: car price regression and econometrics, electric production forecasting (ARIMA), wine quality, Airbnb Europe prices, student performance, missing migrants, Global Knowledge Index, and a CO2 emissions trading model.
+More repos: car price regression and econometrics, electric production forecasting (ARIMA), wine quality, student performance, missing migrants, Global Knowledge Index, and a CO2 emissions trading model.
 
 ## Find me
 
