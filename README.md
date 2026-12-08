@@ -1,6 +1,8 @@
 # Hi, I'm Hamsa 👋
 
-Data science graduate from Cairo University (Statistics), based in Cairo. I work with statistics, SQL, Python and Power BI, and I like turning messy data into a clear answer.
+**Statistics Graduate @ Cairo University | Data Analysis / Data Science**
+
+Based in Cairo. I work with statistics, SQL, Python and Power BI, and I like turning messy data into a clear answer.
 
 I'm currently in the ITIDA Train to Hire Data Analytics bootcamp (delivered by Sprints), and I'm Vice Head of the IEEE Data Science branch.
 
