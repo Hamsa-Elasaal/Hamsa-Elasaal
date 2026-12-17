@@ -10,7 +10,7 @@ I'm currently in the ITIDA Train to Hire Data Analytics bootcamp (delivered by S
 
 - **Statistics:** R, regression, survival analysis, time series, categorical analysis
 - **Data work:** SQL, Python (pandas, scikit-learn), Excel
-- **Dashboards:** Power BI
+- **Dashboards:** Power BI, Tableau
 
 ## Selected projects
 
@@ -24,6 +24,23 @@ I'm currently in the ITIDA Train to Hire Data Analytics bootcamp (delivered by S
 | [SEER breast cancer survival](https://github.com/Hamsa-Elasaal/seer-breast-cancer-survival) | Kaplan-Meier and log-rank survival analysis (R) |
 
 More repos: car price regression and econometrics, electric production forecasting (ARIMA), wine quality, student performance, missing migrants, Global Knowledge Index, and a CO2 emissions trading model.
+
+## Dashboards
+
+Each is a Power BI or Tableau report I made, with a page you can open and filter in the browser.
+
+| Dashboard | What it shows |
+|---|---|
+| [Superstore profitability](https://hamsa-elasaal.github.io/superstore-nti-dashboard/) | 5,009 orders: where the revenue comes from, and which sub-categories lose money |
+| [Uber bookings](https://hamsa-elasaal.github.io/uber-bookings-dashboard/) | 150,000 bookings: 62% become rides, and where the rest go |
+| [Marketing campaigns](https://hamsa-elasaal.github.io/marketing-campaign-dashboard/) | 2,000 campaigns across four channels: spend, return and audience |
+| [TV shows](https://hamsa-elasaal.github.io/tv-shows-dashboard/) | IMDb Top 250: ratings, votes, episodes and decades |
+| [AdventureWorks sales](https://hamsa-elasaal.github.io/advsales-dashboard/) | 31,465 orders and 109.8M in sales, by year, category and channel |
+| [Northwind trades](https://hamsa-elasaal.github.io/northwind-trades-dashboard/) | 830 orders: products, customers and on-time shipping |
+| [Titanic survivors](https://hamsa-elasaal.github.io/titanic-survivors-dashboard/) | 891 passengers: survival by class, sex, age and family size |
+| [Screentime and stress](https://hamsa-elasaal.github.io/tech-use-stress-wellness-dashboard/) | 5,000 respondents: how screentime moves with stress, sleep and mood |
+| [Superstore customers](https://hamsa-elasaal.github.io/superstore-tableau-dashboard/) | 793 customers: who repeats, and what each one is worth |
+| [Coffee and sleep](https://hamsa-elasaal.github.io/coffee-sleep-wellness-dashboard/) | 9,774 records: caffeine, sleep and heart rate |
 
 ## Find me
 
