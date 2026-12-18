@@ -22,6 +22,7 @@ I'm currently in the ITIDA Train to Hire Data Analytics bootcamp (delivered by S
 | [Social network analysis of trade](https://github.com/Hamsa-Elasaal/social-network-analysis-trade) | Directed, weighted export network of 19 countries (Python and Gephi) |
 | [China modernization boundaries](https://github.com/Hamsa-Elasaal/china-modernization-boundaries) | Categorical analysis of technology adoption and social boundaries, WVS Wave 7 (R) |
 | [SEER breast cancer survival](https://github.com/Hamsa-Elasaal/seer-breast-cancer-survival) | Kaplan-Meier and log-rank survival analysis (R) |
+| [Sampling design for an extended metro line](https://github.com/Hamsa-Elasaal/metro-sampling-design) | Systematic sample design for surveying Cairo University students on the proposed metro extension, 41,571 of about 207,855 (report) |
 
 More repos: car price regression and econometrics, electric production forecasting (ARIMA), wine quality, student performance, missing migrants, Global Knowledge Index, and a CO2 emissions trading model.
 
